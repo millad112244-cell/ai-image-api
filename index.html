@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Image Generator</title>
+</head>
+<body>
+
+<h2>AI Image Generator</h2>
+
+<input type="text" id="prompt" placeholder="Enter prompt">
+<button onclick="generate()">Generate</button>
+
+<br><br>
+
+<img id="image" width="300">
+
+<script>
+async function generate() {
+
+const prompt =
+document.getElementById("prompt").value;
+
+const imageUrl =
+"https://image.pollinations.ai/prompt/" +
+encodeURIComponent(prompt);
+
+document.getElementById("image").src =
+imageUrl;
+
+}
+</script>
+
+</body>
+</html>
